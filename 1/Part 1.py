@@ -1,6 +1,6 @@
 import numpy as np 
 
-with open("input1.txt", "r") as f:
+with open("input.txt", "r") as f:
     data = f.read().splitlines()
 
 data.sort()
